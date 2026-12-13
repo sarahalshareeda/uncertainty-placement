@@ -26,3 +26,18 @@ keywords:
   - reserve planning
 version: 1.0.0
 date-released: "2026-09-28"
+preferred-citation:
+  type: article
+  title: >-
+    Reliability-aware model-dependent uncertainty placement under data
+    asymmetry for probabilistic load forecasting
+  authors:
+    - family-names: Ozdemir
+      given-names: Gulcihan
+    - family-names: Al-Shareeda
+      given-names: Sarah
+      orcid: "https://orcid.org/0000-0001-6337-0453"
+  journal: Sustainable Energy, Grids and Networks
+  year: 2026
+  start: 102641
+  doi: 10.1016/j.segan.2026.102641
