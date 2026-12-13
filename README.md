@@ -6,7 +6,8 @@ Reference implementation for:
 
 > G. Ozdemir and S. Al-Shareeda, *Reliability-Aware Model-Dependent Uncertainty
 > Placement under Data Asymmetry for Probabilistic Load Forecasting*,
-> Sustainable Energy, Grids and Networks (under review).
+> Sustainable Energy, Grids and Networks, art. no. 102641, 2026,
+> doi: [10.1016/j.segan.2026.102641](https://doi.org/10.1016/j.segan.2026.102641).
 
 Probabilistic load forecasters are often trained on rich data and deployed on
 degraded data. This repository compares two ways of attaching uncertainty to a
@@ -115,3 +116,26 @@ Code: MIT. Data in `data/`: CC BY 4.0, from the source above. See `LICENSE`.
 
 If you use this code, please cite the paper and this archive (see
 `CITATION.cff`).
+
+```bibtex
+@article{ozdemir2026uncertainty,
+  author  = {Özdemir, Gülcihan and Al-Shareeda, Sarah},
+  title   = {Reliability-Aware Model-Dependent Uncertainty Placement under
+             Data Asymmetry for Probabilistic Load Forecasting},
+  journal = {Sustainable Energy, Grids and Networks},
+  pages   = {102641},
+  year    = {2026},
+  doi     = {10.1016/j.segan.2026.102641}
+}
+```
+
+## About the lab
+
+This repository is part of the [Saiiara Research Lab](https://claude.ai/artifact/Vm1MHphNNtptPfYcsDYwWd) at Universiti Malaya. Saiiara stands for Security and AI for Intelligent Autonomy and Resilient Architectures. The lab studies how AI and security meet in connected and autonomous systems on land, in the air, and at sea.
+
+The lab is led by Dr. Sarah Al-Shareeda, Senior Lecturer, Department of Computer Systems and Technology, Faculty of Computer Science and Information Technology, Universiti Malaya.
+
+- Lab website: https://claude.ai/artifact/Vm1MHphNNtptPfYcsDYwWd
+- ORCID: https://orcid.org/0000-0001-6337-0453
+- Google Scholar: https://scholar.google.com/citations?user=ygtTtgQAAAAJ
+- Contact: salshareeda@um.edu.my
